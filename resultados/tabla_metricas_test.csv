@@ -1,0 +1,4 @@
+Modelo,F1 macro,Accuracy,Kappa,F1 bajo,F1 medio,F1 alto
+Línea base,0.791,0.79,0.677,0.686,0.771,0.915
+Random Forest,0.859,0.857,0.783,0.771,0.823,0.983
+Gradient Boosting,0.854,0.851,0.774,0.765,0.815,0.981

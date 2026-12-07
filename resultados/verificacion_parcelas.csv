@@ -1,0 +1,6 @@
+id,zona,unidad,tipo,píxeles,% bajo,% medio,% alto,clase mayoritaria,con techo
+1,Jocoli,,,411,0.5,62.5,37.0,medio,sin techo definido
+2,San Francisco,,,355,4.8,46.5,48.7,alto,sin techo definido
+3,Costa,,,622,0.3,99.7,0.0,medio,sin techo definido
+4,Costa,,,531,0.9,15.3,83.8,alto,sin techo definido
+5,Costa,,,260,0.0,5.8,94.2,alto,sin techo definido

@@ -1,0 +1,91 @@
+clase,obs,area_m2,poly_id,unidad,clase_foto,techo_unidad,clase_valida,dentro_secano,toca_mascara,tamano_ok,unidad_ok,usable,clay,sand,silt,textura,techo_textura,clase_con_textura
+alto,,3618.0,1,EItc-22,alto,alto,True,True,False,True,True,True,18.683332443237305,52.43333435058594,28.899999618530273,franco arenosa,alto,alto
+alto,,1186.0,2,EItc-22,alto,alto,True,True,False,True,True,True,19.616666793823242,53.0,27.383333206176758,franco arenosa,alto,alto
+alto,,2994.0,3,EItc-22,alto,alto,True,True,False,True,True,True,18.33333396911621,48.5,33.18333435058594,franca,alto,alto
+medio,,6534.0,4,EItc-22,medio,alto,True,True,False,True,True,True,19.399999618530273,53.28333282470703,27.33333396911621,franco arenosa,alto,medio
+medio,,4226.0,5,EItc-22,medio,alto,True,True,False,True,True,True,19.83333396911621,52.06666564941406,28.183332443237305,franco arenosa,alto,medio
+medio,,1235.0,6,EItc-22,medio,alto,True,True,False,True,True,True,17.200000762939453,54.81666564941406,28.0,franco arenosa,alto,medio
+bajo,,906.0,7,EItc-22,bajo,alto,True,True,False,True,True,True,18.866666793823242,50.45000076293945,30.700000762939453,franca,alto,bajo
+bajo,,2609.0,8,EItc-22,bajo,alto,True,True,False,True,True,True,17.66666603088379,53.53333282470703,28.75,franco arenosa,alto,bajo
+bajo,,1184.0,9,EItc-22,bajo,alto,True,True,False,True,True,True,18.133333206176758,52.03333282470703,29.83333396911621,franco arenosa,alto,bajo
+bajo,,2805.0,10,EItc-22,bajo,alto,True,True,False,True,True,True,19.799999237060547,52.66666793823242,27.53333282470703,franco arenosa,alto,bajo
+bajo,,2799.0,11,EItc-19,bajo,alto,True,True,False,True,True,True,17.633333206176758,52.33333206176758,30.016666412353516,franco arenosa,alto,bajo
+medio,,2507.0,12,EItc-19,medio,alto,True,True,False,True,True,True,19.78333282470703,53.650001525878906,26.516666412353516,franco arenosa,alto,medio
+alto,,1226.0,13,EItc-19,alto,alto,True,True,False,True,True,True,20.016666412353516,51.13333511352539,28.850000381469727,franca,alto,alto
+medio,,4383.0,14,ENtc-28,medio,medio,True,True,False,True,True,True,17.700000762939453,48.66666793823242,33.63333511352539,franca,alto,medio
+medio,,1593.0,15,ENtc-28,medio,medio,True,True,False,True,True,True,16.383333206176758,52.63333511352539,30.96666717529297,franco arenosa,alto,medio
+bajo,,1041.0,16,ENtc-28,bajo,medio,True,True,False,True,True,True,17.266666412353516,53.20000076293945,29.53333282470703,franco arenosa,alto,bajo
+medio,,1238.0,17,ENtc-28,medio,medio,True,True,False,True,True,True,20.96666717529297,54.483333587646484,24.566667556762695,franco arcillo arenosa,medio,medio
+medio,,3033.0,18,ENtc-28,medio,medio,True,True,False,True,True,True,17.866666793823242,54.25,27.883333206176758,franco arenosa,alto,medio
+alto,,8593.0,19,EItc-19,alto,alto,True,True,False,True,True,True,17.600000381469727,50.75,31.649999618530273,franca,alto,alto
+medio,,2441.0,20,EItc-19,medio,alto,True,True,False,True,True,True,17.66666603088379,52.650001525878906,29.683332443237305,franco arenosa,alto,medio
+medio,,2776.0,21,EItc-19,medio,alto,True,True,False,True,True,True,17.016666412353516,55.31666564941406,27.66666603088379,franco arenosa,alto,medio
+medio,,2085.0,22,EItc-19,medio,alto,True,True,False,True,True,True,17.133333206176758,52.81666564941406,30.049999237060547,franco arenosa,alto,medio
+alto,,2875.0,23,EItc-19,alto,alto,True,True,False,True,True,True,18.683332443237305,56.78333282470703,24.53333282470703,franco arenosa,alto,alto
+alto,,2344.0,24,EItc-19,alto,alto,True,True,False,True,True,True,17.649999618530273,54.38333511352539,27.883333206176758,franco arenosa,alto,alto
+alto,,2187.0,25,EItc-19,alto,alto,True,True,False,True,True,True,19.350000381469727,53.349998474121094,27.28333282470703,franco arenosa,alto,alto
+alto,,2272.0,26,EItc-19,alto,alto,True,True,False,True,True,True,16.33333396911621,48.233333587646484,35.43333435058594,franca,alto,alto
+alto,,2412.0,27,EItc-19,alto,alto,True,True,False,True,True,True,20.100000381469727,48.41666793823242,31.450000762939453,franca,alto,alto
+alto,,2894.0,28,EItc-19,alto,alto,True,True,False,True,True,True,20.600000381469727,50.33333206176758,29.066667556762695,franca,alto,alto
+bajo,,3907.0,29,ENtc-28,bajo,medio,True,True,False,True,True,True,21.66666603088379,51.900001525878906,26.41666603088379,franco arcillo arenosa,medio,bajo
+bajo,,2142.0,30,EItc-19,bajo,alto,True,True,False,True,True,True,19.21666717529297,51.66666793823242,29.183332443237305,franca,alto,bajo
+bajo,,3139.0,31,EItc-19,bajo,alto,True,True,False,True,True,True,21.100000381469727,53.150001525878906,25.71666717529297,franco arcillo arenosa,medio,bajo
+bajo,,3526.0,32,ENtc-28,bajo,medio,True,True,False,True,True,True,17.850000381469727,53.68333435058594,28.46666717529297,franco arenosa,alto,bajo
+alto,,1452.0,33,EItc-19,alto,alto,True,True,False,True,True,True,18.66666603088379,52.349998474121094,28.983333587646484,franco arenosa,alto,alto
+alto,,2459.0,34,EItc-19,alto,alto,True,True,False,True,True,True,17.483333587646484,54.58333206176758,27.883333206176758,franco arenosa,alto,alto
+medio,,2103.0,35,EItc-22,medio,alto,True,True,False,True,True,True,18.100000381469727,53.86666488647461,28.08333396911621,franco arenosa,alto,medio
+medio,,1710.0,36,EItc-19,medio,alto,True,True,False,True,True,True,19.933332443237305,51.41666793823242,28.649999618530273,franca,alto,medio
+medio,,2815.0,37,EItc-19,medio,alto,True,True,False,True,True,True,20.03333282470703,52.38333511352539,27.549999237060547,franco arcillo arenosa,medio,medio
+medio,,1543.0,38,EItc-19,medio,alto,True,True,False,True,True,True,16.566667556762695,50.71666717529297,32.71666717529297,franca,alto,medio
+medio,,7246.0,39,EItc-19,medio,alto,True,True,False,True,True,True,19.33333396911621,50.45000076293945,30.25,franca,alto,medio
+medio,,8464.0,40,EItc-19,medio,alto,True,True,False,True,True,True,20.600000381469727,49.599998474121094,29.850000381469727,franca,alto,medio
+bajo,,2579.0,41,EItc-19,bajo,alto,True,True,False,True,True,True,18.08333396911621,51.18333435058594,30.733333587646484,franca,alto,bajo
+medio,,2581.0,42,EItc-19,medio,alto,True,True,False,True,True,True,17.316667556762695,51.733333587646484,30.950000762939453,franca,alto,medio
+alto,,4257.0,43,EItc-19,alto,alto,True,True,False,True,True,True,16.53333282470703,53.349998474121094,30.133333206176758,franco arenosa,alto,alto
+alto,,3428.0,44,EItc-19,alto,alto,True,True,False,True,True,True,19.350000381469727,51.849998474121094,28.799999237060547,franca,alto,alto
+alto,,2788.0,45,EItc-19,alto,alto,True,True,False,True,True,True,19.983333587646484,49.66666793823242,30.350000381469727,franca,alto,alto
+bajo,,2355.0,46,ENtc-28,bajo,medio,True,True,False,True,True,True,17.66666603088379,47.93333435058594,34.400001525878906,franca,alto,bajo
+bajo,,2818.0,47,ENtc-28,bajo,medio,True,True,False,True,True,True,17.633333206176758,54.56666564941406,27.799999237060547,franco arenosa,alto,bajo
+bajo,,3294.0,48,EItc-19,bajo,alto,True,True,False,True,True,True,17.700000762939453,52.29999923706055,29.950000762939453,franco arenosa,alto,bajo
+alto,,2633.0,49,EItc-22,alto,alto,True,True,False,True,True,True,17.21666717529297,51.46666717529297,31.266666412353516,franca,alto,alto
+alto,,2395.0,50,EItc-22,alto,alto,True,True,False,True,True,True,17.850000381469727,51.599998474121094,30.600000381469727,franca,alto,alto
+alto,,2926.0,51,EItc-22,alto,alto,True,True,False,True,True,True,16.600000381469727,54.21666717529297,29.183332443237305,franco arenosa,alto,alto
+alto,,2669.0,52,EItc-22,alto,alto,True,True,False,True,True,True,19.25,53.38333511352539,27.383333206176758,franco arenosa,alto,alto
+alto,,2683.0,53,EItc-22,alto,alto,True,True,False,True,True,True,19.83333396911621,53.08333206176758,27.08333396911621,franco arenosa,alto,alto
+alto,,8233.0,54,EItc-22,alto,alto,True,True,False,True,True,True,17.399999618530273,53.16666793823242,29.46666717529297,franco arenosa,alto,alto
+alto,,2537.0,55,EItc-22,alto,alto,True,True,False,True,True,True,15.75,53.66666793823242,30.549999237060547,franco arenosa,alto,alto
+alto,,2617.0,56,EItc-22,alto,alto,True,True,False,True,True,True,19.850000381469727,52.54999923706055,27.616666793823242,franco arenosa,alto,alto
+alto,,2902.0,57,EItc-22,alto,alto,True,True,False,True,True,True,16.799999237060547,50.516666412353516,32.599998474121094,franca,alto,alto
+alto,,2635.0,58,EItc-19,alto,alto,True,True,False,True,True,True,20.266666412353516,53.20000076293945,26.483333587646484,franco arcillo arenosa,medio,medio
+alto,,2789.0,59,EItc-19,alto,alto,True,True,False,True,True,True,17.850000381469727,51.66666793823242,30.483333587646484,franca,alto,alto
+medio,,2902.0,60,EItc-22,medio,alto,True,True,False,True,True,True,16.71666717529297,54.016666412353516,29.266666412353516,franco arenosa,alto,medio
+medio,,2592.0,61,EItc-22,medio,alto,True,True,False,True,True,True,19.983333587646484,51.71666717529297,28.266666412353516,franca,alto,medio
+medio,,2649.0,62,EItc-22,medio,alto,True,True,False,True,True,True,16.866666793823242,54.13333511352539,29.016666412353516,franco arenosa,alto,medio
+medio,,3049.0,63,EItc-19,medio,alto,True,True,False,True,True,True,20.83333396911621,47.766666412353516,31.299999237060547,franca,alto,medio
+medio,,3035.0,64,EItc-19,medio,alto,True,True,False,True,True,True,14.933333396911621,54.43333435058594,30.66666603088379,franco arenosa,alto,medio
+medio,,2651.0,65,EItc-19,medio,alto,True,True,False,True,True,True,18.03333282470703,50.78333282470703,31.133333206176758,franca,alto,medio
+medio,,2966.0,66,EItc-19,medio,alto,True,True,False,True,True,True,16.233333587646484,46.61666488647461,37.16666793823242,franca,alto,medio
+medio,,2551.0,67,EItc-19,medio,alto,True,True,False,True,True,True,20.433332443237305,48.78333282470703,30.816667556762695,franca,alto,medio
+medio,,2871.0,68,ENtc-28,medio,medio,True,True,False,True,True,True,21.633333206176758,52.38333511352539,26.03333282470703,franco arcillo arenosa,medio,medio
+medio,,2732.0,69,ENtc-28,medio,medio,True,True,False,True,True,True,20.183332443237305,53.18333435058594,26.633333206176758,franco arcillo arenosa,medio,medio
+medio,,2801.0,70,ENtc-28,medio,medio,True,True,False,True,True,True,20.799999237060547,54.88333511352539,24.366666793823242,franco arcillo arenosa,medio,medio
+medio,,2540.0,71,ENtc-28,medio,medio,True,True,False,True,True,True,21.316667556762695,52.86666488647461,25.78333282470703,franco arcillo arenosa,medio,medio
+bajo,,2621.0,72,ENtc-28,bajo,medio,True,True,False,True,True,True,17.116666793823242,52.66666793823242,30.21666717529297,franco arenosa,alto,bajo
+bajo,,2873.0,73,ENtc-28,bajo,medio,True,True,False,True,True,True,20.933332443237305,53.70000076293945,25.366666793823242,franco arcillo arenosa,medio,bajo
+bajo,,2742.0,74,ENtc-28,bajo,medio,True,True,False,True,True,True,20.450000762939453,51.66666793823242,27.883333206176758,franco arcillo arenosa,medio,bajo
+bajo,,2679.0,75,EItc-19,bajo,alto,True,True,False,True,True,True,19.383333206176758,56.099998474121094,24.516666412353516,franco arenosa,alto,bajo
+bajo,,2452.0,76,EItc-19,bajo,alto,True,True,False,True,True,True,20.5,51.516666412353516,27.950000762939453,franco arcillo arenosa,medio,bajo
+bajo,,2470.0,77,EItc-19,bajo,alto,True,True,False,True,True,True,19.33333396911621,50.21666717529297,30.450000762939453,franca,alto,bajo
+bajo,,2904.0,78,EItc-19,bajo,alto,True,True,False,True,True,True,20.21666717529297,53.56666564941406,26.299999237060547,franco arcillo arenosa,medio,bajo
+bajo,,2515.0,79,EItc-19,bajo,alto,True,True,False,True,True,True,17.516666412353516,50.599998474121094,31.91666603088379,franca,alto,bajo
+bajo,,2323.0,80,EItc-19,bajo,alto,True,True,False,True,True,True,20.649999618530273,53.28333282470703,26.016666412353516,franco arcillo arenosa,medio,bajo
+bajo,,2525.0,81,EItc-22,bajo,alto,True,True,False,True,True,True,19.700000762939453,54.11666488647461,26.183332443237305,franco arenosa,alto,bajo
+bajo,,3119.0,82,EItc-22,bajo,alto,True,True,False,True,True,True,19.433332443237305,53.20000076293945,27.450000762939453,franco arenosa,alto,bajo
+bajo,,2819.0,83,EItc-22,bajo,alto,True,True,False,True,True,True,16.316667556762695,56.58333206176758,27.100000381469727,franco arenosa,alto,bajo
+bajo,,2868.0,84,EItc-22,bajo,alto,True,True,False,True,True,True,16.850000381469727,54.33333206176758,28.766666412353516,franco arenosa,alto,bajo
+alto,,2408.0,85,EItc-19,alto,alto,True,True,False,True,True,True,20.350000381469727,49.099998474121094,30.549999237060547,franca,alto,alto
+alto,,2596.0,86,EItc-19,alto,alto,True,True,False,True,True,True,20.483333587646484,51.38333511352539,28.066667556762695,franca,alto,alto
+alto,,2368.0,87,EItc-19,alto,alto,True,True,False,True,True,True,20.483333587646484,53.150001525878906,26.316667556762695,franco arcillo arenosa,medio,medio
+bajo,,2351.0,88,ENtc-28,bajo,medio,True,True,False,True,True,True,20.96666717529297,52.63333511352539,26.41666603088379,franco arcillo arenosa,medio,bajo
+bajo,,3833.0,89,ENtc-28,bajo,medio,True,True,False,True,True,True,17.066667556762695,52.11666488647461,30.816667556762695,franco arenosa,alto,bajo
+bajo,,2831.0,90,ENtc-28,bajo,medio,True,True,False,True,True,True,19.78333282470703,55.41666793823242,24.75,franco arenosa,alto,bajo

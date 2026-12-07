@@ -1,0 +1,4 @@
+,F1 macro (media bootstrap),IC95 inferior,IC95 superior
+Línea base,0.782,0.653,0.908
+Random Forest,0.853,0.743,0.943
+Gradient Boosting,0.848,0.73,0.946
